@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lernseite – Fachinformatiker Systemintegration</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Prüfungstrainer – FISI</h1>
+      <p class="subtitle">Trainiere typische Fragen für die Abschlussprüfung Teil 2.</p>
+      <section id="quiz"></section>
+    </main>
+
+    <template id="question-template">
+      <article class="card">
+        <h2></h2>
+        <p class="question"></p>
+        <div class="options"></div>
+        <button class="check-button" type="button">Antwort prüfen</button>
+        <p class="result" aria-live="polite"></p>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
